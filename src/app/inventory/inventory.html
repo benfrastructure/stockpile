@@ -1,0 +1,18 @@
+<table>
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Description</th>
+            <th>Quantity</th>
+        </tr>
+    </thead>
+    <tbody>
+        @for (inventoryItem of inventoryItems; track inventoryItem.id) {
+            <tr>
+                <td>{{ inventoryItem.name }}</td>
+                <td>{{ inventoryItem.description }}</td>
+                <td>{{ inventoryItem.quantity }}</td>
+            </tr>
+        }
+    </tbody>
+</table>
